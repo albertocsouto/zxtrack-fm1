@@ -13,6 +13,7 @@ touch "$TMP/.nojekyll"
 cd "$TMP"
 git init -q -b gh-pages
 git add -A
-git commit -q -m "Site from $REV"
+SIGN="$(git -C "$ROOT" config --get commit.gpgsign || echo false)"   # (as the repository signs its own)
+git -c commit.gpgsign="$SIGN" commit -q -m "Site from $REV"
 git push -q -f "$URL" gh-pages
 echo "published $SITE to gh-pages ($REV)"
