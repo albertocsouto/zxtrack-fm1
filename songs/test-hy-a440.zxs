@@ -1,0 +1,9 @@
+# A test for the hybrid player: A-4 on the speaker (a beeper instrument) on a 128
+speed 50
+rows 4
+instrument 1 flat beeper tone
+  vol 15
+pattern 0
+  00  A-4 1 F   ... . .   ... . .
+order 0
+loop 0

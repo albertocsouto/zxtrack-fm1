@@ -1,0 +1,24 @@
+{
+ "note": "Field reports: a package (by SHA-256) seen working on an FM-1 with a flash chip (JEDEC id). Only first-hand reports with a link; fm1_preflight.py refuses a chip a package has none for, unless --accept-untested.",
+ "packages": {
+  "3c3a6afd47af11de3b654bcb3a4a1bb2ed95159835da036e8f4f7c84c00616d1": {
+   "name": "fm1-dock 1.0.1 (fm1-dock-1.0.1.fwsc)",
+   "chips": {
+    "856014": "fm1-dock 1.0.1's README: run on FM-1s with the original chip; only the newer chip is listed as not yet tried (https://github.com/joakimeriksson/fm1-dock/tree/v1.0.1#new-in-101)"
+   }
+  },
+  "db1642b2b6fa5c2cccb11ffd13878068bb28601678d3644049f99dc40e7edb8a": {
+   "name": "M-VAVE FM-1 V15 (FM-1_015.fwsc, m-vave/fm1_open sdk/firmware, as The Firmware Hub serves it)",
+   "chips": {
+    "856014": "M-VAVE's own firmware for the FM-1",
+    "B36014": "M-VAVE's own firmware: units with the newer chip ship with FM-1_015, and users restore it on them with M-Flasher (Felucca #320, GR!MM #8)"
+   }
+  },
+  "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67": {
+   "name": "SLOOP 2.8.5 (isod89/sloop-fm1, as The Firmware Hub serves it)",
+   "chips": {
+    "B36014": "a unit of the newer batch (label under the screen), flash 0xB36014 read by M-Flasher: SLOOP 2.8.5 boots and plays; saving across a power cycle not reported (installed with M-Flasher after m-bootloader; https://github.com/jvitkauskas/m-bootloader/issues/41)"
+   }
+  }
+ }
+}

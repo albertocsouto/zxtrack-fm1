@@ -1,0 +1,17 @@
+{
+ "note": "ZX TRACK's copy of fm1-emu's page: one firmware, fm1-dock 1.0.1, served beside it (tryit/). The try-out (?flash=, ?script=) deploys ZX TRACK into it and picks it.",
+ "default": "zxtrack",
+ "skipped": [],
+ "firmwares": [
+  {
+   "id": "zxtrack",
+   "name": "fm1-dock 1.0.1 + ZX TRACK",
+   "version": "1.0.1",
+   "author": "joakimeriksson",
+   "license": "GPL-3.0",
+   "about": "fm1-dock 1.0.1 with ZX TRACK, a ZX Spectrum music tracker, deployed as a module.",
+   "repo": "https://github.com/joakimeriksson/fm1-dock",
+   "package": "../tryit/fm1-dock-1.0.1.fwsc"
+  }
+ ]
+}

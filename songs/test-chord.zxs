@@ -1,0 +1,9 @@
+# A test: A-4, C#5 and E-5 held on the three channels (the A-4 is measured)
+speed 50
+rows 4
+instrument 1 flat tone
+  vol 15
+pattern 0
+  00  A-4 1 F   C#5 1 F   E-5 1 F
+order 0
+loop 0

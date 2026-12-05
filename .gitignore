@@ -1,0 +1,19 @@
+# What make builds (build/, the firmware's fw/build/) and what it generates from the sources
+build/
+fw/build/
+player/tables.inc
+player/beeper_tables.inc
+player/beeptab128.inc
+fm1/zxtrack/song_image.h
+fm1/zxtrack/beeper_image.h
+fm1/zxtrack/hybrid_image.h
+
+# Other people's code and tools, fetched beside ours: the JieLi toolchain (not ours to share), the AC79 SDK's files,
+# fm1-dock, fm1-emu, Dinghy, redcode/Z80, ayumi, sjasmplus
+deps/
+
+# A unit's flash backups and its record: that FM-1's own data
+backups/
+
+__pycache__/
+.DS_Store

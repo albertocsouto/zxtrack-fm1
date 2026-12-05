@@ -1,0 +1,9 @@
+# A test: A-4 held on channel A, at full volume (440 Hz on both players)
+speed 50
+rows 4
+instrument 1 flat tone
+  vol 15
+pattern 0
+  00  A-4 1 F   ... . .   ... . .
+order 0
+loop 0
