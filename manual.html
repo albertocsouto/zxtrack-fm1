@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu primera composición · ZX TRACK</title>
+<meta name="description" content="Manual paso a paso para hacer tu primera canción de ZX Spectrum con ZX TRACK en el M-VAVE FM-1: bajo, melodía, percusión, la canción y la cinta.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23000'/%3E%3Cpath d='M3 16 10 0h2.2L5.2 16z' fill='%23e2231a'/%3E%3Cpath d='M5.6 16 12.6 0h2.2L7.8 16z' fill='%23f6d10b'/%3E%3Cpath d='M8.2 16 15.2 0H16v1.9L9.9 16z' fill='%2332b34a'/%3E%3Cpath d='M10.8 16 16 4.4v5.2L13 16z' fill='%231eb7e9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><b>ZX TRACK</b><small>para el M-VAVE FM-1</small></a>
+    <nav aria-label="Secciones">
+      <a href="./#pruebalo">Pruébalo</a>
+      <a href="manual.html" aria-current="page">Manual</a>
+      <a href="./#escuchalo">Escúchalo</a>
+      <a href="./#spectrum">Al Spectrum</a>
+      <a href="./#instalar">Instalar</a>
+    </nav>
+  </div>
+  <div class="rainbow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</header>
+
+<main class="manual wrap">
+<section class="hero">
+  <h1>Tu primera composición, paso a paso</h1>
+  <p class="lead">En esta guía vas a hacer una canción corta de tres canales: un bajo, una melodía y una percusión.
+    Con ZX TRACK suena igual en el FM-1 que en un ZX Spectrum.</p>
+  <nav class="toc" aria-label="Contenido">
+    <a href="#antes">Antes de empezar</a> · <a href="#pantalla">La pantalla</a> · <a href="#paso1">1 · La demo</a> ·
+    <a href="#paso2">2 · Instrumentos</a> · <a href="#paso3">3 · El bajo</a> · <a href="#paso4">4 · La melodía</a> ·
+    <a href="#paso5">5 · La percusión</a> · <a href="#paso6">6 · La canción</a> · <a href="#paso7">7 · Opciones</a> ·
+    <a href="#paso8">8 · Guardar y al Spectrum</a> · <a href="#problemas">Si algo sale mal</a> · <a href="#chuleta">Chuleta</a>
+  </nav>
+</section>
+
+<section id="antes">
+  <h2>Antes de empezar</h2>
+  <p>ZX TRACK solo se ha probado en el emulador, así que la guía usa el emulador de
+    <a href="./#pruebalo">la página de inicio</a>. En el FM-1 real los pasos son los mismos, con los botones del aparato.</p>
+  <ol>
+    <li>Abre <a href="./#pruebalo">el emulador</a> en Chrome o en Edge.</li>
+    <li>Espera a que ponga <b>Listo</b> y haz clic en el panel del FM-1 para que reciba el teclado.</li>
+  </ol>
+  <p>En la guía cada control se llama por el nombre de su botón en el FM-1. En el ordenador, cada botón es una tecla:</p>
+  <table class="keys btns">
+    <thead><tr><th>Tecla del ordenador</th><th>Botón del FM-1</th></tr></thead>
+    <tbody>
+      <tr><td><kbd>Espacio</kbd></td><td>PLAY</td></tr>
+      <tr><td><kbd>Mayús</kbd> + <kbd>Espacio</kbd></td><td>REC</td></tr>
+      <tr><td><kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> (blancas)<br>
+        <kbd>W</kbd> <kbd>E</kbd> <kbd>T</kbd> <kbd>Y</kbd> <kbd>U</kbd> <kbd>O</kbd> <kbd>P</kbd> (negras)</td><td>el teclado, desde do4</td></tr>
+      <tr><td><kbd>Z</kbd> · <kbd>X</kbd></td><td>OCT− · OCT+</td></tr>
+      <tr><td><kbd>7</kbd> · <kbd>0</kbd> · <kbd>5</kbd> · <kbd>6</kbd></td><td>HOME · SEQ · EDIT · GLO</td></tr>
+      <tr><td><kbd>8</kbd> · <kbd>9</kbd> · <kbd>3</kbd> · <kbd>4</kbd></td><td>SAVE · ARP · ENV · LFO</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>SELECT</td></tr>
+      <tr><td><kbd>,</kbd> <kbd>.</kbd></td><td>ALGORITHM</td></tr>
+      <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>PRESETS</td></tr>
+      <tr><td>el ratón, arrastrando o con la rueda</td><td>los mandos K1, K2, K3 y K4</td></tr>
+    </tbody>
+  </table>
+  <p>Un botón <b>mantenido</b> quiere decir apretarlo un segundo sin soltarlo. También puedes tocar las notas desde un
+    teclado MIDI, o desde el propio FM-1 por USB, con el botón <b>Conectar MIDI</b> del emulador.</p>
+</section>
+
+<section id="pantalla">
+  <h2>La pantalla</h2>
+  <div class="shot-row">
+    <figure class="shot">
+      <img src="img/zxtrack-demo.png" width="360" height="360" alt="La pantalla de ZX TRACK al arrancar: las páginas, el estado P01/08 #00 O+0 S1, la rejilla con los canales A, B y C y los mandos K1 a K4">
+      <figcaption>ZX TRACK al arrancar, con la canción de demostración en la posición 1.</figcaption>
+    </figure>
+    <div>
+      <p>La pantalla de ZX TRACK tiene cuatro zonas. De arriba abajo:</p>
+      <ol>
+        <li><b>Las páginas.</b> PAT es el patrón, SONG la canción, INS los instrumentos y OPT las opciones; la que estás viendo va en blanco.
+          <ul>
+            <li>A la derecha pone la máquina para la que suena: 128, 48K o 128+B.</li>
+            <li>Un <code>*</code> rojo avisa de que hay cambios sin guardar.</li>
+          </ul></li>
+        <li><b>El estado.</b> Pone STOP, PLAY, LOOP, EDIT o REC, seguido de algo como <code>P01/08 #00 O+0 S1</code>:
+          <ul>
+            <li><code>P01/08</code>: posición 1 de 8 de la canción.</li>
+            <li><code>#00</code>: el patrón que suena en esa posición.</li>
+            <li><code>O+0</code>: la octava del teclado.</li>
+            <li><code>S1</code>: el paso, cuántas filas baja el cursor después de cada nota.</li>
+          </ul></li>
+        <li><b>La rejilla del patrón.</b> Las filas van numeradas desde 00, y la del cursor va en azul.
+          <ul>
+            <li>Hay tres canales: A en amarillo, B en verde y C en magenta.</li>
+            <li>Cada celda es nota, instrumento y volumen. <code>E-4 1F</code> es un mi de la octava 4 con el instrumento 1 a volumen F, el máximo.</li>
+            <li>Un punto quiere decir «nada nuevo». <code>...</code> es una celda vacía y <code>A-4 ..</code> es una nota que sigue con el instrumento y el volumen que ya tenía el canal.</li>
+            <li><code>===</code> corta la nota que está sonando.</li>
+          </ul></li>
+        <li><b>Las barras y los mandos.</b> Las barras muestran el nivel de cada canal. Abajo del todo está lo que hace cada
+          mando: K1 en rojo, K2 en amarillo, K3 en verde y K4 en cian. Cambia con la página.</li>
+      </ol>
+    </div>
+  </div>
+  <p>Los instrumentos y los volúmenes van en hexadecimal: del 1 al F son del 1 al 15. En el emulador, la línea de más
+    arriba (<code>ZXTRACK 2CPU 0% OCT +0</code>) es de fm1-dock; la octava que cuenta es la <code>O</code> de ZX TRACK.
+    Mantén GLO en cualquier página y verás su ayuda escrita como un listado de BASIC.</p>
+</section>
+
+<section id="paso1">
+  <h2>Paso 1: escucha la demo y empieza una canción vacía</h2>
+  <p>ZX TRACK arranca con una canción de demostración de 8 posiciones. Escúchala antes de borrarla: así oyes qué hace cada canal.</p>
+  <ol>
+    <li>Pulsa PLAY. La canción suena desde la posición del cursor, y PLAY otra vez la para.</li>
+    <li>Pulsa GLO para ir a la página OPT.</li>
+    <li>Pulsa ARP. ZX TRACK pregunta si quieres una canción nueva.</li>
+    <li>Pulsa OCT+ para decir que sí; OCT− lo cancela.</li>
+    <li>Pulsa HOME para volver al patrón.</li>
+  </ol>
+  <p>Ahora la canción tiene una sola posición, con el patrón 00 vacío. Las notas se han ido, pero se quedan los cinco
+    instrumentos de la demo, la velocidad (6) y el número de filas (16). Si te arrepientes, mantén EDIT y pulsa OCT− para deshacer.</p>
+</section>
+
+<section id="paso2">
+  <h2>Paso 2: conoce los instrumentos</h2>
+  <p>Para esta canción no hace falta crear ningún instrumento: los cinco de la demo ya cubren el bajo, la melodía y la percusión.</p>
+  <table class="keys">
+    <thead><tr><th>Nº</th><th>Nombre</th><th>Cómo suena</th><th>Para qué</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>lead</td><td>tono que baja poco a poco en 19 pasos</td><td>la melodía</td></tr>
+      <tr><td>2</td><td>bass</td><td>tono que se apaga en 14 pasos</td><td>el bajo</td></tr>
+      <tr><td>3</td><td>hat</td><td>ruido muy corto, 5 pasos</td><td>el charles</td></tr>
+      <tr><td>4</td><td>snare</td><td>tono y ruido, 9 pasos</td><td>la caja</td></tr>
+      <tr><td>5</td><td>kick</td><td>tono que cae deprisa, 7 pasos</td><td>el bombo</td></tr>
+    </tbody>
+  </table>
+  <p>Cada paso de la tabla de volumen dura un cincuentavo de segundo, lo que tarda un fotograma del Spectrum. Para oír los instrumentos:</p>
+  <ol>
+    <li>Pulsa EDIT. Se abre la página INS con el instrumento que tienes elegido.</li>
+    <li>Gira PRESETS para pasar de un instrumento a otro, del 1 al 15.</li>
+    <li>Toca unas teclas y oirás el instrumento de la pantalla.</li>
+    <li>Pulsa EDIT otra vez para volver al patrón.</li>
+  </ol>
+  <p>Si quieres cambiar uno, en la página INS:</p>
+  <ul>
+    <li>SELECT elige un paso de la tabla de volumen y K1 le pone el volumen, de 0 a F.</li>
+    <li>K2 cambia la longitud de la tabla, hasta 32 pasos, y K3 el bucle. Con bucle, el sonido se queda en ese paso
+      mientras dura la nota, en vez de apagarse.</li>
+    <li>K4 cambia el periodo del ruido, de 0 a 31: cuanto más bajo, más agudo.</li>
+    <li>SEL enciende o apaga el tono y ENV el ruido.</li>
+    <li>ARP manda el instrumento al altavoz del Spectrum (el beeper). En un 128 la canción usa entonces los dos chips y la cabecera pone 128+B.</li>
+  </ul>
+</section>
+
+<section id="paso3">
+  <h2>Paso 3: el bajo, en el canal B</h2>
+  <p>Vas a escribir ocho notas de bajo, una cada dos filas: cuatro la y cuatro fa. ZX TRACK nombra las notas en inglés:
+    C D E F G A B son do re mi fa sol la si, así que <code>A-2</code> es el la de la octava 2.</p>
+  <ol>
+    <li>Ponte en el canal B: gira ALGORITHM un clic a la derecha.</li>
+    <li>Elige el bajo: gira K2 hasta que abajo ponga <code>INS 2</code>.</li>
+    <li>Baja dos octavas con OCT− dos veces, hasta que el estado ponga <code>O-2</code>. La tecla de do es ahora el do 2.</li>
+    <li>Activa la grabación con REC. El estado pasa a EDIT, en rojo y parpadeando.</li>
+    <li>Pon el paso en 2: mantén REC y gira SELECT hasta que el estado ponga <code>S2</code>.</li>
+    <li>Con el cursor en la fila 00, toca la, la, la, la, fa, fa, fa, fa. En el ordenador son las teclas
+      <kbd>H</kbd> <kbd>H</kbd> <kbd>H</kbd> <kbd>H</kbd> <kbd>F</kbd> <kbd>F</kbd> <kbd>F</kbd> <kbd>F</kbd>.</li>
+    <li>Desactiva REC y pulsa PLAY para escucharlo. PLAY otra vez lo para.</li>
+  </ol>
+  <p>Cada nota baja el cursor dos filas, así que las ocho llenan las filas 00, 02, 04 y así hasta la 14. Después el cursor
+    vuelve a la 00. En la rejilla verás <code>A-2 2.</code>: la nota, el instrumento 2 y el volumen sin cambiar.</p>
+  <p>Si te equivocas, vuelve a la fila con SELECT y escribe encima; con la canción parada, SELECT mueve el cursor de fila
+    en fila. Con REC activo, ARP borra la celda y ENV pone una nota de corte (<code>===</code>), que hace callar el canal en esa fila.</p>
+</section>
+
+<section id="paso4">
+  <h2>Paso 4: la melodía, en el canal A</h2>
+  <p>La melodía tiene ocho notas, una cada dos filas, como el bajo: la, do, la, mi, fa, la, do, la. Sube y baja por las notas de los acordes del bajo.</p>
+  <ol>
+    <li>Ponte en el canal A: gira ALGORITHM un clic a la izquierda.</li>
+    <li>Elige el instrumento de melodía: gira K2 hasta que abajo ponga <code>INS 1</code>.</li>
+    <li>Sube dos octavas con OCT+ dos veces, hasta que el estado ponga <code>O+0</code>.</li>
+    <li>Comprueba que el cursor está en la fila 00; si no, llévalo con SELECT.</li>
+    <li>Activa REC. El paso sigue en 2.</li>
+    <li>Toca la4, do5, la4, mi4, fa4, la4, do5, la4. En el ordenador son las teclas
+      <kbd>H</kbd> <kbd>K</kbd> <kbd>H</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>H</kbd> <kbd>K</kbd> <kbd>H</kbd>.</li>
+    <li>Desactiva REC y pulsa PLAY: ya suenan el bajo y la melodía juntos.</li>
+  </ol>
+  <p>También puedes grabar con la canción sonando: con REC activo y PLAY en marcha, cada nota cae en la fila siguiente a
+    la que suena. Pulsa LFO en un canal para silenciarlo mientras escuchas los otros, y otra vez LFO para volver a oírlo.</p>
+</section>
+
+<section id="paso5">
+  <h2>Paso 5: la percusión, en el canal C</h2>
+  <p>La percusión va en tres pasadas por el canal C: el bombo, la caja y el charles. Cada uno es un instrumento, con su octava y su paso.</p>
+  <div class="cols3">
+    <div>
+      <h3>El bombo, filas 00 y 08</h3>
+      <ol>
+        <li>Ponte en el canal C: gira ALGORITHM dos clics a la derecha.</li>
+        <li>Gira K2 hasta <code>INS 5</code> y baja a <code>O-2</code> con OCT− dos veces.</li>
+        <li>Activa REC. Mantén REC y gira SELECT hasta <code>S8</code>.</li>
+        <li>Con el cursor en la fila 00, toca do dos veces (la tecla <kbd>A</kbd>).</li>
+      </ol>
+    </div>
+    <div>
+      <h3>La caja, filas 04 y 12</h3>
+      <ol>
+        <li>Lleva el cursor a la fila 04 con SELECT.</li>
+        <li>Gira K2 hasta <code>INS 4</code> y sube a <code>O+0</code> con OCT+ dos veces.</li>
+        <li>Toca do dos veces (la tecla <kbd>A</kbd>).</li>
+      </ol>
+    </div>
+    <div>
+      <h3>El charles, filas 02, 06, 10 y 14</h3>
+      <ol>
+        <li>Lleva el cursor a la fila 02 con SELECT.</li>
+        <li>Gira K2 hasta <code>INS 3</code> y sube a <code>O+1</code> con OCT+ una vez.</li>
+        <li>Mantén REC y gira SELECT hasta <code>S4</code>.</li>
+        <li>Toca do cuatro veces (la tecla <kbd>A</kbd>).</li>
+      </ol>
+    </div>
+  </div>
+  <div class="shot-row">
+    <figure class="shot">
+      <img src="img/zxtrack-patron00.png" width="360" height="360" alt="El patrón 00 terminado: la melodía en A, el bajo en la-2 en B, y en C el bombo, el charles y la caja">
+      <figcaption>El patrón 00 terminado, con el cursor en la fila 03 para ver de la 00 a la 07.</figcaption>
+    </figure>
+    <div>
+      <p>Desactiva REC y pulsa PLAY. El patrón 00 está completo: bajo, melodía, bombo, caja y charles.</p>
+      <p>Si una parte suena demasiado fuerte, ponte en su celda con REC activo y baja el volumen con K3.</p>
+    </div>
+  </div>
+</section>
+
+<section id="paso6">
+  <h2>Paso 6: de un patrón a una canción</h2>
+  <p>Una canción es una lista de posiciones, y en cada una suena un patrón. Para la segunda parte vas a clonar el patrón
+    00, que guarda la percusión, y a cambiar solo el bajo y la melodía por do y sol.</p>
+  <ol>
+    <li>Pulsa SEQ para abrir la página SONG. Hay una posición, con el patrón 00.</li>
+    <li>Pulsa ENV para clonar. ZX TRACK copia el patrón en uno nuevo, el 01, lo pone en la posición 2 y avisa con <code>CLONED</code>.</li>
+    <li>Pulsa HOME. El estado pone <code>P02/02 #01</code>: estás en la copia.</li>
+    <li><b>El bajo.</b> Ponte en el canal B, con <code>INS 2</code>, <code>O-2</code> y <code>S2</code>. Lleva el cursor a la
+      fila 00 con SELECT, activa REC y toca do3 cuatro veces y sol2 cuatro veces (las teclas
+      <kbd>K</kbd> <kbd>K</kbd> <kbd>K</kbd> <kbd>K</kbd> <kbd>G</kbd> <kbd>G</kbd> <kbd>G</kbd> <kbd>G</kbd>).
+      Las notas nuevas se escriben encima de las de la copia.</li>
+    <li><b>La melodía.</b> Ponte en el canal A, con <code>INS 1</code>, <code>O+0</code> y el cursor en la 00. Toca sol4,
+      do5, sol4, mi4, re4, sol4, si4, sol4 (las teclas
+      <kbd>G</kbd> <kbd>K</kbd> <kbd>G</kbd> <kbd>D</kbd> <kbd>S</kbd> <kbd>G</kbd> <kbd>J</kbd> <kbd>G</kbd>).</li>
+    <li>Desactiva REC. Gira PRESETS hasta la posición 1 y pulsa PLAY: suena la posición 1, después la 2, y vuelve a empezar.</li>
+  </ol>
+  <p>En la página SONG también puedes:</p>
+  <ul>
+    <li>Insertar una posición detrás del cursor con SEL. Tiene el mismo patrón, y K1 le cambia el patrón; pasado el último, K1 crea uno vacío.</li>
+    <li>Borrar la posición del cursor con ARP.</li>
+    <li>Elegir con K2 el bucle: la posición a la que vuelve la canción cuando se acaba.</li>
+  </ul>
+  <p>Por ejemplo, para que suene 00, 01, 00, 01: en la posición 2 pulsa SEL y baja K1 a 00. Después pulsa SEL otra vez y
+    sube K1 a 01. Una canción admite hasta 64 posiciones y 32 patrones.</p>
+</section>
+
+<section id="paso7">
+  <h2>Paso 7: velocidad, filas y salida</h2>
+  <p>La página OPT (GLO) ajusta la canción entera. Cada mando cambia una cosa:</p>
+  <table class="keys">
+    <thead><tr><th>Mando</th><th>Qué cambia</th><th>Valores</th></tr></thead>
+    <tbody>
+      <tr><td>K1 SPEED</td><td>fotogramas por fila: menos es más rápido</td><td>1 a 31; 6 es una fila cada 0,12 s</td></tr>
+      <tr><td>K2 ROWS</td><td>filas de cada patrón</td><td>1 a 32</td></tr>
+      <tr><td>K3 OUT</td><td>por dónde suena</td><td>AY con estéreo ABC o ACB, AY en mono, BEEPER (48K)</td></tr>
+      <tr><td>K4 PLAY</td><td>qué repite PLAY</td><td>la canción entera, o solo el patrón (el estado pone LOOP)</td></tr>
+    </tbody>
+  </table>
+  <p>Con 4 filas por pulso, la velocidad 6 son 125 pulsos por minuto, la 5 son 150 y la 8 son 94.</p>
+  <p>La salida decide qué Spectrum hará falta:</p>
+  <ul>
+    <li><b>AY</b> suena en un 128K, +2, +2A o +3, o en un 48K con una interfaz AY. ABC pone el canal A a la izquierda,
+      el B en el centro y el C a la derecha; ACB cambia de sitio el B y el C.</li>
+    <li><b>BEEPER (48K)</b> toca toda la canción por el altavoz de cualquier 48K. Los tres canales siguen sonando, pero el
+      ruido solo se oye como golpes de percusión.</li>
+    <li><b>128+B</b> aparece si marcas un instrumento con ARP en la página INS: ese instrumento sale por el altavoz y el resto por el AY.</li>
+  </ul>
+  <p>El ARP de esta página es NEW SONG, el del paso 1.</p>
+</section>
+
+<section id="paso8">
+  <h2>Paso 8: guárdala y mándala a un Spectrum</h2>
+  <p><b>Guardar.</b> Pulsa SAVE: ZX TRACK guarda la canción en la memoria del FM-1, avisa con <code>SONG SAVED</code> y
+    quita el <code>*</code> rojo. Con la canción parada, también se guarda sola 3 segundos después del último cambio.</p>
+  <p class="warn">El emulador del navegador no guarda nada entre visitas. Para conservar tus canciones en el ordenador,
+    usa el emulador de escritorio con un fichero de memoria; desde una copia del repositorio:</p>
+  <pre class="code">deps/fm1-emu-bin/fm1-emu-0.5.1-macos-arm64/fm1-live --fwsc deps/fm1-dock-release/fm1-dock-1.0.1.fwsc --flash build/fm1-flash.bin</pre>
+  <p>Las teclas son las mismas, y lo que guardes sigue en <code>build/fm1-flash.bin</code> la próxima vez.</p>
+  <p><b>Mandarla a un Spectrum por cable.</b> Elige antes la salida (paso 7) para el Spectrum que tengas.</p>
+  <ol>
+    <li>Conecta la salida de auriculares del FM-1 a la entrada EAR del Spectrum y pon el volumen al máximo. Con el emulador, usa la salida de auriculares del ordenador.</li>
+    <li>En el Spectrum escribe <code>LOAD ""</code> y pulsa ENTER, o elige <i>Tape Loader</i> en el menú del 128.</li>
+    <li>En el FM-1, mantén SAVE un segundo. Aparece la cinta con su barra de progreso y empieza a sonar la carga.</li>
+    <li>Cuando termina, la canción suena sola en el Spectrum. Cualquier tecla del Spectrum la para y vuelve a BASIC.</li>
+  </ol>
+  <p>SAVE corta la cinta a medias, y cualquier botón después vuelve al editor.</p>
+</section>
+
+<section id="problemas">
+  <h2>Si algo sale mal</h2>
+  <p>Casi todo se arregla con deshacer: mantén EDIT y pulsa OCT−. Deshace solo el último cambio; OCT+ lo rehace.</p>
+  <table class="keys">
+    <thead><tr><th>Si…</th><th>Haz esto</th></tr></thead>
+    <tbody>
+      <tr><td>una nota está mal</td><td>vuelve a su fila con SELECT y escribe encima, con REC activo</td></tr>
+      <tr><td>quieres vaciar una celda</td><td>ARP, con REC activo</td></tr>
+      <tr><td>una nota suena demasiado</td><td>ENV en la fila donde debe callar: pone <code>===</code></td></tr>
+      <tr><td>falta o sobra una fila</td><td>mantén ARP y gira SELECT (el canal del cursor) o ALGORITHM (los tres canales): a la derecha inserta, a la izquierda quita</td></tr>
+      <tr><td>K1, K3 o K4 dicen <code>REC: EDIT</code></td><td>activa REC: solo cambian celdas mientras grabas</td></tr>
+      <tr><td>el cursor no se mueve</td><td>para la canción con PLAY: mientras suena, SELECT y PRESETS no mueven el cursor</td></tr>
+      <tr><td>quieres oír un canal solo</td><td>LFO silencia el canal del cursor; otra vez LFO lo devuelve</td></tr>
+      <tr><td>las teclas no hacen nada en el navegador</td><td>haz clic en el panel del emulador</td></tr>
+      <tr><td>no recuerdas qué hace un botón</td><td>mantén GLO: la ayuda de la página</td></tr>
+      <tr><td>quieres empezar de cero</td><td>NEW SONG: GLO, ARP y OCT+</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="chuleta">
+  <h2>Chuleta de controles</h2>
+  <p>Lo que hace cada control en cada página. «Con REC» quiere decir que solo cambia la celda mientras grabas.</p>
+  <div class="table-scroll">
+  <table class="keys grid">
+    <thead><tr><th>Control</th><th>PAT (HOME)</th><th>SONG (SEQ)</th><th>INS (EDIT)</th><th>OPT (GLO)</th></tr></thead>
+    <tbody>
+      <tr><td>SELECT</td><td>fila; con REC mantenido, el paso</td><td>posición</td><td>paso de la tabla de volumen</td><td>–</td></tr>
+      <tr><td>ALGORITHM</td><td>canal</td><td>–</td><td>–</td><td>–</td></tr>
+      <tr><td>PRESETS</td><td>posición de la canción</td><td>posición</td><td>número de instrumento</td><td>–</td></tr>
+      <tr><td>K1</td><td>nota (con REC)</td><td>patrón de la posición</td><td>volumen del paso</td><td>velocidad</td></tr>
+      <tr><td>K2</td><td>instrumento</td><td>bucle de la canción</td><td>longitud de la tabla</td><td>filas</td></tr>
+      <tr><td>K3</td><td>volumen (con REC)</td><td>–</td><td>bucle del instrumento</td><td>salida</td></tr>
+      <tr><td>K4</td><td>patrón de la posición (con REC)</td><td>–</td><td>periodo del ruido</td><td>canción o patrón</td></tr>
+      <tr><td>teclas</td><td>se oyen; con REC, se escriben</td><td>se oyen</td><td>se oye el instrumento</td><td>se oyen</td></tr>
+      <tr><td>ARP</td><td>borrar la celda (con REC); mantenido + SELECT o ALGORITHM: filas</td><td>borrar la posición</td><td>AY o altavoz</td><td>canción nueva</td></tr>
+      <tr><td>ENV</td><td>nota de corte (con REC)</td><td>clonar el patrón</td><td>ruido sí o no</td><td>–</td></tr>
+      <tr><td>SEL</td><td>–</td><td>insertar una posición</td><td>tono sí o no</td><td>–</td></tr>
+      <tr><td>LFO</td><td>silenciar el canal</td><td>–</td><td>–</td><td>–</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>En todas las páginas:</p>
+  <ul>
+    <li>PLAY toca desde la posición del cursor, y otra vez para.</li>
+    <li>REC activa y desactiva la grabación.</li>
+    <li>SAVE guarda; mantenido, manda la canción por cinta.</li>
+    <li>OCT− y OCT+ cambian la octava, de −3 a +3. Con EDIT mantenido, deshacen y rehacen.</li>
+    <li>HOME vuelve al patrón. GLO mantenido enseña la ayuda de la página.</li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>Los pasos de esta guía se han comprobado tecla a tecla en fm1-emu, con fm1-dock 1.0.1 y ZX TRACK.
+    <a href="./">Volver a ZX TRACK</a>.</p>
+</footer>
+</body>
+</html>

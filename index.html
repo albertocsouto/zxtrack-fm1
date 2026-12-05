@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZX TRACK · música de ZX Spectrum en el M-VAVE FM-1</title>
+<meta name="description" content="Un tracker de tres canales para el M-VAVE FM-1 que compone música para el ZX Spectrum. Pruébalo en el navegador: el FM-1 emulado con fm1-dock y ZX TRACK instalados.">
+<meta property="og:title" content="ZX TRACK · música de ZX Spectrum en el M-VAVE FM-1">
+<meta property="og:description" content="Compón en el FM-1 y carga la canción en un Spectrum real. Pruébalo en el navegador.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23000'/%3E%3Cpath d='M3 16 10 0h2.2L5.2 16z' fill='%23e2231a'/%3E%3Cpath d='M5.6 16 12.6 0h2.2L7.8 16z' fill='%23f6d10b'/%3E%3Cpath d='M8.2 16 15.2 0H16v1.9L9.9 16z' fill='%2332b34a'/%3E%3Cpath d='M10.8 16 16 4.4v5.2L13 16z' fill='%231eb7e9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><b>ZX TRACK</b><small>para el M-VAVE FM-1</small></a>
+    <nav aria-label="Secciones">
+      <a href="#pruebalo">Pruébalo</a>
+      <a href="manual.html">Manual</a>
+      <a href="#escuchalo">Escúchalo</a>
+      <a href="#spectrum">Al Spectrum</a>
+      <a href="#instalar">Instalar</a>
+    </nav>
+  </div>
+  <div class="rainbow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <h1>Música de ZX Spectrum, compuesta en el FM-1</h1>
+  <p class="lead">Un tracker de tres canales que corre en el FM-1 como módulo de fm1-dock.
+    Lo que oyes es lo que sonará en un Spectrum real: el FM-1 ejecuta el mismo reproductor Z80 que va en la cinta,
+    sobre un Z80 y un chip AY emulados.</p>
+</section>
+
+<section id="pruebalo" class="wrap">
+  <div class="emu-head">
+    <h2>Pruébalo aquí</h2>
+    <p class="say" id="say" role="status" aria-live="polite">Cargando el emulador…</p>
+    <button id="midi-btn" type="button" title="Toca ZX TRACK desde un teclado MIDI conectado al ordenador, o desde el propio FM-1 por USB">Conectar MIDI</button>
+    <button id="again" type="button">Empezar de nuevo</button>
+  </div>
+  <p class="midi-say" id="midi-say" role="status" aria-live="polite" hidden></p>
+  <div class="emu-frame">
+    <iframe id="emu" title="El M-VAVE FM-1 emulado, con ZX TRACK" allow="midi; autoplay"></iframe>
+  </div>
+  <p class="note">El FM-1 corre entero en tu navegador con <a href="https://github.com/joakimeriksson/fm1-emu">fm1-emu</a>:
+    su procesador, su pantalla y su sonido, con fm1-dock 1.0.1 y ZX TRACK ya instalados. Haz clic en el panel para que
+    reciba el teclado. Lo que hagas aquí no se guarda entre visitas.</p>
+</section>
+
+<section id="teclado" class="wrap">
+  <div class="cols">
+    <div>
+      <h2>Primeros pasos</h2>
+      <p class="lead small">¿Primera vez? <a href="manual.html">Tu primera composición, paso a paso</a>: una canción entera, del bajo a la cinta.</p>
+      <ol class="steps">
+        <li>Pulsa <kbd>Espacio</kbd>: suena la canción de demostración desde la fila del cursor. <kbd>Espacio</kbd> otra vez la para.</li>
+        <li><kbd>Mayús</kbd>+<kbd>Espacio</kbd> activa la grabación (REC, en rojo y parpadeando).
+          Las teclas de piano escriben notas en el cursor y este avanza.</li>
+        <li>Muévete con <kbd>←</kbd><kbd>→</kbd> por las filas y con <kbd>,</kbd><kbd>.</kbd> por los canales A, B y C.</li>
+        <li><kbd>0</kbd> muestra la canción, <kbd>5</kbd> el instrumento y <kbd>7</kbd> vuelve al patrón.</li>
+        <li>Mantén <kbd>6</kbd> para ver la ayuda de cada página, escrita como un listado de BASIC.</li>
+        <li>Mantén <kbd>8</kbd> un segundo: la canción sale por cinta, con las franjas en el borde y el sonido que carga un Spectrum.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>El teclado del ordenador</h2>
+      <table class="keys">
+        <thead><tr><th>Tecla</th><th>FM-1</th><th>En ZX TRACK</th></tr></thead>
+        <tbody>
+          <tr><td><kbd>Espacio</kbd></td><td>PLAY</td><td>tocar y parar</td></tr>
+          <tr><td><kbd>Mayús</kbd>+<kbd>Espacio</kbd></td><td>REC</td><td>editar</td></tr>
+          <tr><td><kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> … <kbd>L</kbd><br><kbd>W</kbd> <kbd>E</kbd> <kbd>T</kbd> … <kbd>P</kbd></td><td>teclado</td><td>notas: blancas y negras, desde Do4</td></tr>
+          <tr><td><kbd>Z</kbd> <kbd>X</kbd></td><td>OCT− OCT+</td><td>octava; <i>no</i> y <i>sí</i> en las preguntas</td></tr>
+          <tr><td><kbd>7</kbd></td><td>HOME</td><td>patrón</td></tr>
+          <tr><td><kbd>0</kbd></td><td>SEQ</td><td>canción</td></tr>
+          <tr><td><kbd>5</kbd></td><td>EDIT</td><td>instrumento</td></tr>
+          <tr><td><kbd>6</kbd></td><td>GLO</td><td>opciones; mantenido, la ayuda</td></tr>
+          <tr><td><kbd>8</kbd></td><td>SAVE</td><td>corto, guardar; largo, cinta</td></tr>
+          <tr><td><kbd>9</kbd> <kbd>3</kbd> <kbd>4</kbd></td><td>ARP ENV LFO</td><td>borrar celda, nota de corte, silenciar canal</td></tr>
+          <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>SELECT</td><td>fila</td></tr>
+          <tr><td><kbd>,</kbd> <kbd>.</kbd></td><td>ALGORITHM</td><td>canal</td></tr>
+          <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>PRESETS</td><td>posición en la canción</td></tr>
+          <tr><td>ratón</td><td>K1–K4</td><td>los valores de abajo en pantalla</td></tr>
+        </tbody>
+      </table>
+      <p class="dim small">Los cuatro mandos K1–K4 se giran con el ratón: arrastra hacia arriba o hacia abajo, o usa la rueda.
+        Sus etiquetas, abajo en la pantalla, van en rojo, amarillo, verde y cian.</p>
+    </div>
+  </div>
+</section>
+
+<section id="escuchalo" class="wrap">
+  <h2>Una canción, tres reproductores</h2>
+  <p class="lead small">Tres reproductores Z80 escritos para este proyecto tocan la misma canción. El FM-1 ejecuta el que vayas a usar.
+    Estas grabaciones salen del Z80 emulado, tal cual.</p>
+  <div class="cards">
+    <article class="card">
+      <h3>AY <span class="tag">128K, +2, +3</span></h3>
+      <p>Todo en el chip AY: tres canales con volumen y ruido.</p>
+      <audio controls preload="none" src="audio/demo.m4a"></audio>
+      <a class="dl" href="files/demo.tap" download>demo.tap</a>
+    </article>
+    <article class="card">
+      <h3>Beeper <span class="tag">cualquier 48K</span></h3>
+      <p>Todo en el altavoz: tres canales de pulso, y el volumen convertido en ancho de pulso.</p>
+      <audio controls preload="none" src="audio/demo-beep.m4a"></audio>
+      <a class="dl" href="files/demo-beep.tap" download>demo-beep.tap</a>
+    </article>
+    <article class="card">
+      <h3>Híbrido <span class="tag">128K</span></h3>
+      <p>Los dos chips a la vez: la melodía en el AY y la percusión en el altavoz.</p>
+      <audio controls preload="none" src="audio/hybrid.m4a"></audio>
+      <a class="dl" href="files/hybrid.tap" download>hybrid.tap</a>
+    </article>
+  </div>
+</section>
+
+<section id="spectrum" class="wrap">
+  <div class="cols">
+    <div>
+      <h2>Del FM-1 a un Spectrum</h2>
+      <p><b>Por cable, sin ordenador.</b> Conecta la salida de auriculares del FM-1 a la entrada EAR del Spectrum.
+        En el Spectrum escribe <code>LOAD ""</code>, o elige <i>Tape Loader</i> en el menú del 128K, y mantén SAVE en el FM-1.</p>
+      <p><b>Con fichero.</b> Los <code>.tap</code> de arriba son para una divMMC, un TZXDuino o un emulador como Fuse, ZEsarUX o JSSpeccy.</p>
+      <p>Al cargar, la canción empieza a sonar sola. Cualquier tecla la para y vuelve a BASIC.</p>
+    </div>
+    <div>
+      <h2>Qué Spectrum hace falta</h2>
+      <p>El AY necesita un 128K, +2, +2A o +3, o un 48K con una interfaz AY en los puertos del 128K.
+        Para un 48K sin AY, elige el altavoz en OPCIONES › OUT = BEEPER: el FM-1 cambia de reproductor y la cinta sale para 48K.</p>
+      <p class="warn">La señal de cinta se ha comprobado decodificándola de vuelta byte a byte, pero todavía no se ha probado en un Spectrum real.</p>
+    </div>
+  </div>
+</section>
+
+<section id="instalar" class="wrap">
+  <h2>Instálalo en tu FM-1</h2>
+  <ol class="steps">
+    <li>Instala <a href="https://joakimeriksson.github.io/fm1-dock/#install">fm1-dock 1.0.1</a> desde su página, con Chrome o Edge y el FM-1 conectado por USB.</li>
+    <li>Descarga <a href="files/zxtrack.dock" download>zxtrack.dock</a> y suéltalo en <i>Deploy a module</i>, en
+      <a href="https://joakimeriksson.github.io/fm1-dock/#console">la consola de fm1-dock</a>.
+      Desde un terminal también vale: <code>tools/dock.py deploy zxtrack.dock</code>.</li>
+    <li>En el FM-1, mantén HOME y elige ZXTRACK.</li>
+  </ol>
+  <p class="warn">ZX TRACK solo se ha probado en el emulador, todavía no en un FM-1 de verdad. Instalar firmware es bajo tu responsabilidad.
+    Si algo va mal, encender el FM-1 con OCT− pulsado entra en el modo de rescate por USB.</p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>Proyecto personal, sin relación con M-VAVE.
+    El emulador de esta página es <a href="https://github.com/joakimeriksson/fm1-emu">fm1-emu</a> de Joakim Eriksson (MIT),
+    con <a href="https://github.com/joakimeriksson/fm1-dock/tree/v1.0.1">fm1-dock 1.0.1</a> (GPL-3.0).
+    El Z80 del módulo es <a href="https://github.com/redcode/Z80">redcode/Z80</a> (LGPL-3.0).</p>
+</footer>
+</body>
+</html>

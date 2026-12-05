@@ -1,0 +1,10 @@
+{
+ "firmware": "fm1dock",
+ "modules": {
+  "zxtrack": {
+   "script": "zxtrack.txt",
+   "flash": "zxtrack.flash",
+   "module": "ZXTRACK"
+  }
+ }
+}
